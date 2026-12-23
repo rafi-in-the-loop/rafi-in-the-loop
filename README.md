@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**rafi-in-the-loop/rafi-in-the-loop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Rafi 👋
 
-Here are some ideas to get you started:
+CSE student and junior developer. I build full-stack web apps and deploy them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **[User App](https://user-app-kappa-snowy.vercel.app)**: React frontend to add, edit and delete users ([code](https://github.com/rafi-in-the-loop/user-app))
+- **[My API](https://my-api-y34t.onrender.com/users)**: REST API with Express and PostgreSQL ([code](https://github.com/rafi-in-the-loop/my-api))
+
+## Tech
+JavaScript · React · Node.js · Express · PostgreSQL · Git · Vercel · Render
+
+## Currently learning
+Authentication, TypeScript
