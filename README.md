@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Rafi 👋
 
 CSE student and junior developer. I build full-stack web apps and deploy them.
